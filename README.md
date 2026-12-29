@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Logo.png" alt="Winsidian logo" width="112">
+<img src="Images/Logo.png" alt="Winsidian logo" width="112">
 
 # Winsidian
 
